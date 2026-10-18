@@ -2,7 +2,7 @@
 
 ## 📌 Intellectual Property & Non-Derivation Notice
 
-NeuroCOBOL V3.0 is a fully original computer program and infrastructure language authored by **José Manuel Moreno Cano**.
+NeuroCOBOL V3.0 is a fully original computer program and infrastructure language authored by **cyberenigma-lgtm (Noxferion)**.
 
 ---
 
@@ -11,7 +11,7 @@ NeuroCOBOL V3.0 is a fully original computer program and infrastructure language
 - **Safe Creative Registration ID**: [`2609217054592`](https://www.safecreative.org/work/2609217054592-neurocobol-v3-0-lenguaje-de-orquestacion-cognitiva-compilador-y-runtime-soberano)
 - **Official Public URL**: [https://www.safecreative.org/work/2609217054592-neurocobol-v3-0-lenguaje-de-orquestacion-cognitiva-compilador-y-runtime-soberano](https://www.safecreative.org/work/2609217054592-neurocobol-v3-0-lenguaje-de-orquestacion-cognitiva-compilador-y-runtime-soberano)
 - **Spain Central IP Expediente**: `00765-02939466`
-- **Ring 0 Seal**: `0x4A4D4D43` (*JMMC*)
+- **Ring 0 Seal**: `0x4359454E` (*CYEN*)
 
 ---
 

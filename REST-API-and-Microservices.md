@@ -25,8 +25,8 @@ Returns system status, authority seal, and Safe Creative registration details.
 {
   "status": "ONLINE",
   "system": "NeuroCOBOL V3.0 Microservice Bridge",
-  "authority_seal": "0x4A4D4D43",
-  "author": "José Manuel Moreno Cano (Noxferion)",
+  "authority_seal": "0x4359454E",
+  "author": "cyberenigma-lgtm (Noxferion) (Noxferion)",
   "safe_creative_id": "2609217054592",
   "safe_creative_url": "https://www.safecreative.org/work/2609217054592-neurocobol-v3-0-lenguaje-de-orquestacion-cognitiva-compilador-y-runtime-soberano",
   "ip_registration": "00765-02939466"
